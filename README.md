@@ -23,7 +23,7 @@
 ---
 
 ## 📌 Current Project
-### 🔹 [Digital Twin-Based 3D Simulation for Emergency Response and Beach Safety](https://github.com/yourusername/digital-twin-simulation)
+### 🔹 [BeachGuard for Emergency Response and Beach Safety](https://github.com/yourusername/digital-twin-simulation)
 - Building a **real-time 3D simulation** using digital twin technology.  
 - Designed to improve **emergency response** efficiency and **beach safety monitoring**.  
 - Leveraging **Unity, IoT sensors, and Machine Learning models**.
