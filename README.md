@@ -23,7 +23,7 @@
 ---
 
 ## 📌 Current Project
-### [OrionAI – Adaptive Multi-Model Orchestration Engine]
+### [OrionAI – Adaptive Multi-Model Orchestration Engine](https://github.com/shreyasnayak7/OrionAI.git)
 - Built an **adaptive AI orchestration engine** with dynamic routing.
 - Implemented **sequential context switching and cost-aware model selection**.
 - Developed using **PyTorch, HuggingFace Transformers, and FastAPI**.
