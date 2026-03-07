@@ -52,12 +52,12 @@
 ---
 
 ## 📌 Projects
-### [BeachGuard – Smart Surveillance for Beach Safety](https://github.com/shreyasnayak7/beach-guard.git)
+### 🔹 [BeachGuard – Smart Surveillance for Beach Safety](https://github.com/shreyasnayak7/beach-guard.git)
 - Developed **AI-powered surveillance system** for detecting drowning risks and unsafe activities.
 - Used **computer vision for real-time monitoring**.
 - Implemented **alert mechanisms to notify lifeguards instantly**.
 
-### 🔹 [Ship Detection Using SAR Imagery with KNN Classification]([https://github.com/yourusername/ship-detection-knn](https://github.com/shreyasnayak7/sar-ship-detection.git))
+### 🔹 [Ship Detection Using SAR Imagery with KNN Classification](https://github.com/shreyasnayak7/sar-ship-detection.git)
 - Implemented **KNN** for ship detection in SAR images using Python, scikit-learn, and OpenCV.
 - Applied preprocessing techniques like **denoising** and **feature extraction**.
 
@@ -68,9 +68,9 @@
 
 # 📄 Publication
 
-[**Deep Learning-Based Ship Detection in SAR Imagery** ](https://www.jetir.org/view?paper=JETIRGX06132)
-Published in **JETIR – Journal of Emerging Technologies and Innovative Research**  
-ISSN: 2349-5162 | July 2025
+### 🔹 [**Deep Learning-Based Ship Detection in SAR Imagery** ](https://www.jetir.org/view?paper=JETIRGX06132)
+- Published in **JETIR – Journal of Emerging Technologies and Innovative Research**  
+- ISSN: 2349-5162 | July 2025
 
 ---
 
